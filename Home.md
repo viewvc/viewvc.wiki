@@ -1,1 +1,1 @@
-Welcome to the viewvc wiki!
+Welcome to the ViewVC wiki!
